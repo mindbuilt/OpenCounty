@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./index.html', './growth.html'],
+  content: ['./index.html', './programs.html', './growth.html'],
   theme: {
     borderRadius: {
       none: '0px',
@@ -8,7 +8,7 @@ module.exports = {
     },
     extend: {
       fontFamily: {
-        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+        display: ['Archivo', 'sans-serif'],
         sans: ['"IBM Plex Sans"', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'monospace'],
       },
