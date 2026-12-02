@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: ['./index.html', './advisory.html', './growth.html', './programs.html'],
+  content: ['./index.html', './advisory.html', './build.html', './growth.html', './programs.html'],
   theme: {
     borderRadius: {
       none: '0px',
